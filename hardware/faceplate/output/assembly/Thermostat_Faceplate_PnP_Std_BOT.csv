@@ -1,0 +1,13 @@
+# Pick&Place Position Data File
+#
+# Project Name:        Thermostat Faceplate
+# Project Version:     v2.2b
+# Board Name:          default
+# Generation Software: LibrePCB 1.3.0
+# Generation Date:     2025-10-31T16:11:01
+# Unit:                mm
+# Rotation:            Degrees CCW
+# Board Side:          Bottom
+# Assembly Types:      THT, SMT, THT+SMT, Fiducial, Other
+
+Designator,Value,Device,Package,Position X,Position Y,Rotation,Side,Type
