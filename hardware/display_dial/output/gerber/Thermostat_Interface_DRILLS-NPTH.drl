@@ -1,0 +1,35 @@
+M48
+; #@! TF.GenerationSoftware,LibrePCB,LibrePCB,1.3.0
+; #@! TF.CreationDate,2025-10-31T16:10:14
+; #@! TF.ProjectId,Thermostat Interface,1a3b4037-7fcc-4822-99c1-663971c66476,v2.2b
+; #@! TF.Part,Single
+; #@! TF.SameCoordinates
+; #@! TF.FileFunction,NonPlated,1,2,NPTH
+FMAT,2
+METRIC,TZ
+; #@! TA.AperFunction,MechanicalDrill
+T1C2.0
+; #@! TA.AperFunction,MechanicalDrill
+T2C2.75
+; #@! TA.AperFunction,MechanicalDrill
+T3C4.0
+%
+G90
+G05
+M71
+T1
+G00X-29.0Y13.915
+M15
+G01X-29.0Y-8.835
+M16
+G05
+T2
+X9.604375Y29.21
+T3
+X-26.75Y-19.0
+X26.75Y-19.0
+X26.75Y19.0
+X-12.30375Y-29.31875
+X-26.75Y19.0
+T0
+M30
