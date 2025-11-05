@@ -1,0 +1,15 @@
+# Pick&Place Position Data File
+#
+# Project Name:        Thermostat Programmer
+# Project Version:     v2.2b
+# Board Name:          default
+# Generation Software: LibrePCB 1.3.0
+# Generation Date:     2025-10-31T17:32:20
+# Unit:                mm
+# Rotation:            Degrees CCW
+# Board Side:          Bottom
+# Assembly Types:      THT, SMT, THT+SMT, Fiducial, Other
+
+Designator,Value,Device,Package,Position X,Position Y,Rotation,Side,Type
+J1,SAMTEC_FTSH-110-01-F-D-RA,SAMTEC_FTSH-110-01-F-D-RA,SAMTEC_FTSH-110-01-F-D-RA,0.0,19.9,0.0,Bottom,THT
+U1,CH343P MODULE,JESSINIE CH343P USB to Serial Port Module,JESSINIE CH343P USB to Serial Port Module,0.0,-8.89,270.0,Bottom,THT
